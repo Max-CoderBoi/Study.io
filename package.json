@@ -10,5 +10,25 @@
     "dotenv": "^17.2.3",
     "pdf-parse": "^1.1.1",
     "readline-sync": "^1.4.10"
-  }
+  },
+  "name": "rag_study_chatbot",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000S\u0000t\u0000u\u0000d\u0000y\u0000.\u0000i\u0000o\u0000\r\u0000 \u0000",
+  "main": "context.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Max-CoderBoi/Study.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Max-CoderBoi/Study.io/issues"
+  },
+  "homepage": "https://github.com/Max-CoderBoi/Study.io#readme"
 }
